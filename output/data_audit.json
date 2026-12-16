@@ -1,0 +1,16 @@
+{
+  "matches": 20,
+  "event_rows": 94361,
+  "on_ball_engagement_rows": 17445,
+  "raw_engagement_records_with_affected_option": 1346,
+  "unique_affected_options": 1284,
+  "repeated_engagement_records_collapsed": 62,
+  "unique_first_engagement_events": 1284,
+  "match_clusters": 20,
+  "attempted": 561,
+  "not_attempted": 723,
+  "not_attempted_rate": 0.5630841121495327,
+  "analysis_complete_cases": 1284,
+  "tracking_files_present": 20,
+  "tracking_files_are_git_lfs_pointers": true
+}
